@@ -62,10 +62,21 @@ Write clear instructions for making your flag. In class, make each other's flags
 
 Corin Hewitt, *Seed Stage*; Rebecca Ruetten; Sub Rosa; Snask; Anagrama; *Things Organized Neatly*; Jason Travis's photo portraits of people with their belongings.
 
+## FF120 Color Design version (Fall 2024)
+
+For first-years, as the last project of [the color course](../lecture-color/README.md). Same three phases, with color and “home” brought forward:
+
+- **Still life:** 5–15 objects of personal significance, standing for your identity, interests, ideas of “home” and experiences. How do the composition *and the color* of everything you included carry the meanings you care about? Are your signs immediate, concrete stand-ins, or several abstractions away from what they mean? Any medium; 1920×1080 or a shape that means something.
+- **Flag:** distill the still life into an abstract personal flag. Experiment with color, shape and symbol.
+- **Instructions:** written only, or something you could explain out loud. Be specific about colors, proportions and placement. At least three classmates make your flag from the instructions without seeing it. On the last day of class the whole group did this together.
+
+How to write the instructions (the handout from that last day): start with a one-sentence summary; give the proportion as a ratio (3:2); say how the flag divides; name each color and decide how exact you need to be; place every shape by measurement or proportion; then write it as numbered steps.
+
+Extra references for this version: *The Story of Still Life* (documentary), the Tate's still-life glossary entry, Robert Seldon Duncanson's still lifes (1840s), the painter Yingzhao Liu, Jacob Reischel's photographs, and the Are.na channel [project-still-life](https://www.are.na/kristian-bjornard/project-still-life).
+
 ## Notes for reuse
 
 - The flag step is where the semiotics gets tested: the still life can lean on context and many objects, but the flag has to carry the same meaning in a few shapes and colors. The telephone instructions then test whether the form can be described at all.
-- The same still-life-to-flag sequence ran in FF120 Color Design (Fall 2024) as A4: Still Life + Flags. The color version is a good one for first-years.
 - Companion pieces: the [semiotic commons workshop](../workshop-semiotic-commons/workshop-semiotic-commons.md) uses the same signs-and-meaning ground with zines and posters. DI220's P4, Semiotic Signage System (Spring 2027), is in the private `syllabiBuilder` until that term ends.
 
 ## Sources

@@ -23,7 +23,7 @@ The rule: a brief lives in one place. Briefs for courses being taught now stay i
 | workshop-circular-economy-design | “Waste” Collection (PRD223 Spring 2024) | Notion body + PRD223 syllabus | to do |
 | lecture-what-is-sustainable-graphic-design | GD314 SGD: Reduce, Reuse, Recycle; the publication | github.com/gd314-sgd/publication (already open) | link only |
 | lecture-exhibiting | GD420: Exhibition Text, Exhibition Roles | syllabiBuilder | link only |
-| (no lecture folder yet) | FF120 Color Design, Fall 2024: ten projects | Notion only | decide: new `lecture-color/`? |
+| lecture-color | FF120 Color Design, Fall 2024: A1–A3, E1–E6 (A4 lives in lecture-some-semiotics) | here | done 2026-11-19 |
 | (no lecture folder yet) | IM1 web projects 2014, GD2 2016–17 web and type projects | old ookb sites | back up first; pair later |
 | (no lecture folder yet) | Storehouse of Treasures (2017 → GD420 2026), AD1 Concrete Fluid Amorphous, What Is GD | syllabiBuilder (2026 version); Dropbox; Notion | link the current one |
 
@@ -48,4 +48,4 @@ The rule: a brief lives in one place. Briefs for courses being taught now stay i
 
 ## Log
 - 2026-11-19 — Inventory of Notion, syllabiBuilder, Dropbox and the old ookb sites. GD365 batch done (see `sustainable-packaging.md`). Drawdown Diptych's Notion row pointed at its file here.
-- 2026-11-19 — GD365 mini projects written from Kristian's memory. Old ookb sites mirrored to Dropbox. Semiotics batch: Semiotic Still Life, Typologies, Subjective Dictionary into `lecture-some-semiotics/` with a new README; Notion rows added for Typologies and Subjective Dictionary.
+- 2026-11-19 — GD365 mini projects written from Kristian's memory. Old ookb sites mirrored to Dropbox. Semiotics batch: Semiotic Still Life, Typologies, Subjective Dictionary into `lecture-some-semiotics/` with a new README; Notion rows added for Typologies and Subjective Dictionary. Packaging the Immaterial requirements added (approved by Kristian). New `lecture-color/` from the FF120 Fall 2024 Canvas export: README, 3 projects, 6 exercises; FF120 still-life version added as a section of the semiotics brief; all 10 FF120 Notion rows pointed at their files. Forough Abadian credited for the lecture decks and the color-wheel project idea; glossary and warm/cool pages left out (reference text, possibly not his).
