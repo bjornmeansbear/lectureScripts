@@ -1,11 +1,12 @@
 # A Carbon Sequestering Book
-carbon-sequestering-book · case study published; essay in rough draft · updated 2026-09-27
+carbon-sequestering-book · case study published; essay in the wiki as a working draft · updated 2026-11-28
 
 ## Where things are
 - Case study — `a.wjerk.shop/case-study-carbon-sequestering-book.html` (published)
 - Published links — see `a.wjerk.shop/connections.json`; so far only the are.na `bibliography` channel `carbon-capture-sequester-whatever-reduce-carbon` (137 blocks, closed)
 - Essay notes — `sentence-a-day/otherIdeas/CarbonSequesteringBook.md` (spine, materials to research, format ideas, related tiddlers)
-- Essay draft — `sentence-a-day/otherIdeas/CarbonDrawdownBook-draft.md` (rough, one file). Later becomes chunked tiddlers (pattern: `sessions/NEXT-tiddler-migration.md`)
+- Essay draft — `sentence-a-day/otherIdeas/CarbonDrawdownBook-draft.md` (rough, one file). Since 2026-11-28 also in the wiki as tiddlers (below); the wiki copy is the one to edit now.
+- Wiki (2026-11-28) — essay [[A Book That Draws Down Carbon]] (Essays, working draft); ideas [[One-Way Ink]], [[Getting to Dark]], [[The Threshold Book]]; [[A Carbon Sequestering Book: Notes]] (spine, checked precedents, materials marked "research to do", formats). [[A CO2 Absorbing Book?]] points to the essay. All five listed under `related` in connections.json, so they link to the case study.
 - Materials channel — are.na `carbon-sequestering-book` (id 5783674, closed), role `sourcing`. Published link: see connections.json
 
 ## Decided
@@ -16,7 +17,7 @@ carbon-sequestering-book · case study published; essay in rough draft · update
 ## Next
 - Kristian returning to the draft to theorize and speculate further. His edits so far: cut the drawdown pun and the Climate Designers paragraph, so it ends on “I still haven't found the ink.”
 - Maybe: send it as the first “MM Notes” in-between newsletter piece (Buttondown) to restart the newsletter. Ending invites replies. Not decided.
-- Check whether the book Kristian remembers is *Visionaire 56 Solar*, *The Outside Book*, or the “4442” one.
+- The book Kristian remembers (clear ink, read outdoors): still not found as of 2026-11-28. The bracket stays in the essay.
 - Check the unverified materials in the notes file (biochar pigment, AIR-INK, olivine, cyanobacteria, sorbents) and add the ones that hold up to the channel. Still missing from it: Fresh Press, Patagonia × Living Ink, *Cradle to Cradle*, *The Upcycle*.
 
 ## Log
@@ -27,3 +28,4 @@ carbon-sequestering-book · case study published; essay in rough draft · update
 - 2026-09-27 — Added Phoebe Nightingale, *The Sun Will Set Into My Palms* (cyanotype cover, prints the reader's hands) to the channel (Are.na now counts 22 blocks) and the notes.
 - 2026-09-27 — Rough draft saved: `CarbonDrawdownBook-draft.md`. Decided: the ink has to be one-way and dark. Routes to dark (scytonemin crusts, RMIT liquid metal, biochar) are in the notes.
 - 2026-09-27 — Kristian edited the draft. Newsletter idea raised (MM Notes between monthly issues). Session paused here.
+- 2026-11-28 — Draft and notes brought into Bjørnpaedia as five tiddlers (see Where things are). Kristian's calls: working draft yes; new page, not merged into "A CO2 Absorbing Book?"; the unverified materials published but marked as research to do; notes put in first person.
