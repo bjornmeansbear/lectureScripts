@@ -104,9 +104,7 @@ Most recently Chris and I have been doing a chair-making project, Chair-ness, wh
 
 ## From content management to Claude Code
 
-From back when it was novel to use content management systems, up through the pandemic, I tried to stay on the cutting edge of how content management was evolving: how you could pull things from many different places, and then how the dynamic web projects we were building could also output printed things. It just started to get so hard to stay up to date with the newest web tech if I wasn't building things all the time…
-
-Now, in this age of AI assisted tools, I find myself revisiting those old concepts with much more capable programmatic abilities, because Claude Code can do the actual code part for me. I've been building workflows that take content I'm collecting, synthesize it, connect things I had in disparate places into single places I can edit and manage, and then make print files and web things all from the same sources, using only HTML, CSS and some Python. This has been amazing, and it fits how I like to work. I have an idea and I can see it. I can rapidly try a bunch of different things, and abandon things quickly if necessary. The skills and concepts I built up were slow, and sometimes annoying and frustrating, but they work the way my brain works. Now I can do those things super fast, in a flurry, it outputs the thing I was trying to output, and I still feel in control of it.
+For years I built content management systems that pulled content in from many places and could output both websites and print. Keeping up with web tech got hard when I wasn't building all the time. Now Claude Code does the code part for me, so I'm back at it: content I collect, edited in one place, that becomes print files and websites, using only HTML, CSS and some Python. This deck is one of them. I have an idea and I can see it, fast, and I still feel in control. I used to need my developer friends, who were all volunteers. Now Claude Code can be my volunteer friend for code projects.
 
 ## Design as an attitude
 
@@ -116,10 +114,8 @@ That's how I usually feel. I get excited about something and I need to make some
 
 Lately, I'm mostly a professor, and I've been doing a lot to rethink what design is: how we update and iterate and evolve our design curriculum, and where the shared skills, methods and mentalities are between our architecture department, graphic design, product design, a new biodesign area starting, and our master's in social design. Where's the Venn diagram where all these overlap, and can we lean into that space to build new curriculum from? I spend a lot of time thinking about that.
 
-What we're building is more ways to prototype your ideas. Can you 3D print something? Can you cut something out of wood and bolt it together? Can you make an actual functional digital prototype in Figma? And where do the new language models fit? I'm not so interested in the image-making models, because the images are what I want to make. But language models that can code fill a void for me, or draft emails so I just hve somehting to edit and send… I often can't take things far enough without my developer colleagues, who were all just my volunteer friends.
-
-Now Claude Code can be my volunteer friend for code projects… whew!
+What we're building is more ways to prototype your ideas. Can you 3D print something? Can you cut something out of wood and bolt it together? Can you make an actual functional digital prototype in Figma?
 
 ## The End
 
-I see all of that as prototyping. and that's designing for me, typography is just a way to interact with the world :) -> and I then just always Treat design as a medium for intellectual inquiry and self-expression.
+I see all of that as prototyping. That's what designing is for me: a way to think, and a way to say something.
