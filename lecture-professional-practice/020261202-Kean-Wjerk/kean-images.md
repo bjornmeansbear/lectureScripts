@@ -50,6 +50,7 @@ Your own side:
 - `p5-contemporary/`: `06-CAB-ContemporaryIdentity.jpg` (the C system), `07-CAB-ContemporaryNeon.jpg`, `cave-banners1/2.jpg` (2014 speaker series), `FutureHomeOf-big2.jpg` and `_IGP9035.jpeg` (the 2011 "Future Home of" banner)
 - `p5--new-view-…`, `p5--new-view-kids--*`, `p5--contemporary-cafe-mark--*`, `p5--lol-decade-antic-art--*`, `p5--baltimore-liste--*` (logo, coasters, window): Contemporary Museum marks, 2010–11
 - ★ `p5--urbanite-67…`, `-70…` (Green Guide), `-71…`, `-77…`, `-80…`: five *Urbanite* covers and concepts (2010–11), plus `p5--urbanite-project-2011-…` (website)
+- Not usable: *Urbanite* Issue 100 (Nov 2015) in Dropbox `1 Work/Urbanite Magazine 2015/`. Kristian designed only its website and promotion; someone else designed the interior. Its font list (League Gothic, Univers, etc.) says nothing about his 2010–11 covers. Confirmed 2026-12-02.
 - Dropbox `1 Work/FLOSS/` has clean SVG logos for Scribus, Inkscape, Tux, GNU and Copyleft, if you want a row of the tools
 
 Confirmed 2026-12-01: the yellow flags are the D Center, not the Contemporary Museum.
