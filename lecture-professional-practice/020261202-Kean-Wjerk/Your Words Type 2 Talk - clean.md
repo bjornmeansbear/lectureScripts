@@ -1,34 +1,26 @@
 # Your Words: Type 2 Talk (filler removed)
 
-Dec 1, 2026. Same words as `Your Words Type 2 Talk.md`, with the ums, likes, you-knows, false starts and repeats taken out. Nothing reworded beyond what the cut needed. Your asides to yourself are in [brackets].
-
-## The brief
-
-It's a Type 2 class. Trevitt, the faculty, is a publication designer. He tries to keep the presentations open-ended: if you're excited about what you're showing, the students will be too. People mostly talk about their work, their perspective on creative practice, and their journey. So how quickly can I get through all that in 30 minutes and leave room for Q&A? Maybe that means 40 minutes.
-
 ## Who I am
 
-I'm mostly a print, web and publication designer. I've done a lot of books, business-to-business magazines, some weeklies, some alt monthlies, publications with art museums, some book covers, and a lot of websites.
+Hey I'm Kristian Bjornard, MICA, Wjerk... I'm mostly a print, web and publication designer. I've done a lot of books, business-to-business magazines, some weeklies, some alt monthlies, publications with art museums, some book covers, and a lot of websites.
 
 ## Origins
 
-I was an art major. I was into painting and photography, made some sculptures, and was also really interested in music. Being visually artistic and having a bunch of friends in bands meant I made shirts and posters and cover art for people. That revealed it was an actual job you could do.
+I was an art major. I was into painting and photography, made some sculptures, and was also really interested in music. Being visually artistic and having a bunch of friends in bands meant I made shirts and posters and cover art for people. That revealed that Design was an actual job one could do.
 
 ## Sean Zindren and the first book
 
-So I tried to find anything I could, and I met a guy at an AIGA event named Sean Zindren. He had just started his own little studio, just him, and had gotten a couple of big book projects. I convinced him, with my terrible portfolio, to give me a chance.
+So I tried to find anything I could, and I met a guy at an AIGA event named Sean Zindren. He had just started his own studio, just him, and had gotten a couple of big book projects. 
 
-I was unrelenting. He gave me his contact at the AIGA thing, and I emailed him every week until he decided he would meet me.
+He gave me his contact at the AIGA thing, and I emailed him every week until he decided he would meet me. I was unrelenting. I convinced him, with my terrible portfolio, to give me a chance. It was maybe to just get me to stop bothering him.
 
-So I show up, and he says, okay, let's see what you can do. I've got this new book, let's give it a go. It was called *More Alive with Color*, a Pantone book about your personal fashion colors: what season you are, and how that should influence how you pick clothes and makeup. A perfect thing for two dudes to be working on together.
+So I show up, and he says, okay, let's see what you can do. I've got this new book, let's give it a go. It was called *More Alive with Color*, a Pantone book about your personal fashion colors: what season you are, and how that should influence how you pick clothes and makeup. A perfect thing for two dudes to be working on together in a basement.
 
-He gave me Robert Bringhurst's *Elements of Typographic Style*, the manuscript, and some specs from the printer: the book was supposed to be this many pages long. He said, "You need to figure out how to lay out the pages. Let me know if you have any questions." I had no clue what he was talking about. So I read *Elements of Typographic Style* that day at his studio, and found the chapter on how you decide how long a line should be and how you calculate line heights. Once you know the average number of characters in a line, you can figure out how many words are on a page, and how many words are in the manuscript, and you can divide those up. So I did a bunch of designs that either spread the words evenly across all the pages, or left a bunch of big blank pages, or found other ways to split up the word count. Once I had that, I started figuring out how word count relates to different grid systems, which leave you other kinds of flexibility on the page. It was a great first thing to be turned loose on: read things, try things, show them to somebody, and have him tell me they were bad, or that he didn't like them, and what he would do instead.
-
-[This is all too much information, but it could be condensed to a few slides.]
+He gave me Robert Bringhurst's *Elements of Typographic Style*, the manuscript, and some specs from the printer: the book was supposed to be this many pages long. He said, "You need to figure out how to lay out the pages. Let me know if you have any questions." I had no clue what he was talking about. So I read *Elements of Typographic Style* that day at his studio, and found the chapter on how you decide how long a line should be and how you calculate line lengths. Once you know the average number of characters in a line, you can figure out how many words are on a page, and how many words are in the manuscript, and you can divide those up. So I did a bunch of designs that either spread the words evenly across all the pages, or left a bunch of big blank pages, or found other ways to split up the word count. Once I had that, I started figuring out how word count relates to different grid systems, which leave you other kinds of flexibility on the page. It was a great first thing to be turned loose on: read things, try things, show them to somebody, and have him tell me they were bad, or that he didn't like them, and what he would do instead.
 
 ## Biodiesel to the web
 
-I worked with him for a couple of years. He was one guy in a small studio, so I was only part-time and found other projects and freelance things too. I met some guys who were making their own biodiesel, and I decided that was cool.
+I worked with him for a couple of years. I was only part-time and found other projects and freelance things too. I met some guys who were making their own biodiesel, and I decided that was cool. I started working with them on that and other green projects
 
 Then we started making websites and doing branding, because people buying biodiesel from us asked, who can we contact to do green graphic design or green web design? And we said we do those things, even though up until then we hadn't thought we were doing those things.
 
@@ -52,15 +44,13 @@ I also often end up working for ideologically focused places. I've tried to find
 
 I was the designer at the Contemporary Museum for a while. It didn't have a collection or a space; it organized interesting, socially connected art exhibitions.
 
+Sue spaid?
+
+Green Acres -> Ecovention Europed
+
 ### *Urbanite*
 
 I worked at a magazine called *Urbanite*. It was just me and the editors, putting the magazine together every month. It had been designed by somebody else, and I was trying to take it over and make it seem hipper and more modern. It was a free monthly, often about cool things: how can we get more green energy into our cities? What if we got rid of the freeway and daylighted the nature that got covered over when it was built? A lot of social justice stories, and a lot of music and food and culture too.
-
-### The D Center
-
-I've done a few identities that I think were cool and successful. And I'm just not capable of not generating tons of things. Here's a logo I worked on for the D Center, a design organization focused mostly on architecture and urban design, which got into graphic and product design too, depending on the events they were running.
-
-We were trying to think of the simplest way to flag that you're this interesting entity that doesn't have a space and is always hosting things at other places. So we literally made yellow flags in all these different shapes. We found some old ladies in Virginia who ran a custom handmade flag business, and we said, we just need yellow flags in these different shapes. They said, that's all you need? We said yes, that's it. They thought it was weird that we didn't want to put anything on the flags. I think a couple of them had the big black D that could also be a chair, or some other graphic form.
 
 ## The HR magazine, ten years
 
@@ -73,6 +63,8 @@ They sold it to companies that you outsource your HR to, who gave it to their cl
 That was also a key choice. Here are some spreads from the HR stuff.
 
 ## Juniper
+
+I've done a few identities that I think were cool and successful. 
 
 [I might be going on too long at this point.] The Juniper identity is cool because I tried so many different things. It was also an experiment in: I have these ideas, how quickly can I make them?
 
