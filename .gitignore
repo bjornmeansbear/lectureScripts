@@ -1,7 +1,6 @@
 .DS_Store
 .env
 build/
-book/output/
 __pycache__/
 
 # Big visual files live outside git (see README, "Images and big files").
