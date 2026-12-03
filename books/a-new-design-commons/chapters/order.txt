@@ -1,0 +1,16 @@
+# One chapter path per line, in reading order. # starts a comment or drops
+# a line from the book. Every entry here points at booklet-new-design-
+# commons/, which keeps the chapters -- nothing is copied into this folder.
+# That folder's own OUTLINE.md states the same rule for itself: source
+# files stay where they are.
+
+../../booklet-new-design-commons/00-introduction.md
+../../booklet-new-design-commons/01-free-as-in-freedom.md
+../../booklet-new-design-commons/02-the-libre-designer.md
+../../booklet-new-design-commons/03-everything-is-a-remix.md
+../../booklet-new-design-commons/04-copyright-and-the-commons.md
+../../booklet-new-design-commons/05-sustainable-design-doesnt-exist.md
+../../booklet-new-design-commons/06-welfare-of-all-life.md
+../../booklet-new-design-commons/07-signs-signaling-sustainability.md
+../../booklet-new-design-commons/08-teaching-the-commons.md
+../../booklet-new-design-commons/09-future-possibles.md

@@ -1,0 +1,31 @@
+# A New Design Commons. Chapters live in booklet-new-design-commons/, in
+# place -- chapters/order.txt points there rather than copying anything in.
+# Everything about the page and the fonts lives here; `bjook build` reads it.
+
+kind   = "essays"
+title  = "A New Design Commons"
+author = "Kristian Bjornard"
+
+[page]                  # 6in x 9in, no bleed
+width   = "6in"
+height  = "9in"
+top     = "0.62in"
+bottom  = "0.88in"
+inside  = "0.75in"
+outside = "0.55in"
+
+[type]
+text      = "Gentium"          # Manutius: the serif body face
+text_alt  = "Libre Franklin"   # Brockmann: the sans face for instructional
+                               # chapters (lists, labeled moves)
+mono      = "Space Mono"       # kickers, running head, page number
+size      = "11pt"
+fonts_dir = "~/Code/libreFontLibrary/Families"
+
+[essays]
+accent = "#c53965"      # the one accent color: rubrication, the Brockmann
+                         # numeral, cross-references
+ink    = "#191513"
+
+[folio]
+position = "bottom-center"
