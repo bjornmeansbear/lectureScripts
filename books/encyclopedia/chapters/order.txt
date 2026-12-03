@@ -1,0 +1,40 @@
+# One main file per lecture or workshop, read in place from its own folder.
+# "part: Name" groups everything below it. Slides, transcripts, notes and
+# older drafts are left out; swap a line to pick a different version.
+
+part: Sustainable Graphic Design
+../../lecture-what-is-sustainable-graphic-design/WhatIsSGD.md
+../../lecture-utopian-gestures/0202103132325-TheseGesturesAreUndoubtedlyUtopian.md
+../../lecture-the-bits-that-make-up-a-design-philosophy/lecture-the-bits-that-make-up-a-design-philosophy.md
+../../lecture-climate-design/ClimateDesigners.md
+../../lecture-design-for-the-future-today/2026-09-design-for-the-future-today-script.md
+../../lecture-chair-ness/chairness-script.md
+
+part: Signs and Semiotics
+../../lecture-some-semiotics/essay-some-semiotics.md
+../../lecture-signs-signaling-on-substrates/lecture-signs-signaling-on-substrates.md
+
+part: Media, Time and Motion
+../../lecture-pure-content/lecture-the-nineteen-year-test.md
+../../lecture-everything-is-a-motion-graphic/compiled-from-tiddlers.md
+../../lecture-time-speed-motion/compiled-from-tiddlers.md
+
+part: Design Inquiry (DI 200)
+../../lecture-design-thinking/di200-wk1-design-thinking-lecture.md
+../../lecture-ethnographic-research/di200-wk1-ethnographic-research-lecture.md
+../../lecture-systems-thinking/DI 200 — Seeing the System Lecture Script.md
+
+part: Professional Practice
+../../lecture-professional-practice/KzooProfessionalPracticeScript.md
+../../lecture-professional-practice/020261202-Kean-Wjerk/Your Words Type 2 Talk - clean.md
+
+part: Workshops
+../../workshop-open-source-design/workshop-open-source-design.md
+../../workshop-semiotic-commons/workshop-semiotic-commons.md
+../../workshop-semiotic-commons/workshop-drawdown-diptych.md
+../../workshop-sustainabilitist-principles/workshop-sustainabilitist-principles.md
+../../workshop-circular-economy-design/workshop-3p-plastic.md
+../../workshop-circular-economy-design/workshop-spontaneous-lamp.md
+../../workshop-designing-for-the-future/workshop-designing-for-the-future.md
+../../workshop-form-content-context/workshop-form-content-context.md
+../../workshop-structured-creativity/workshop-structured-creativity.md

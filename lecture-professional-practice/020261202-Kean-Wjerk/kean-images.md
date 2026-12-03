@@ -139,3 +139,82 @@ In `images/p9-teaching/`, from Dropbox `2 Teaching/`:
 - `field-trip-*` (2): DI hub visit to J.L. Clark (press proof table; group in hairnets). Students' faces: check before showing outside MICA.
 
 Not used: `MICA AY26/Fall25/HAWxMICA/WorkShopImages` is family and travel photos.
+
+## Part 5, revised 2026-12-02: D Center out; Green Acres, Ecovention Europe, MICA grad in
+
+- D Center slides removed from the Figma part 5 row (the files in `images/p5-dcenter/` stay).
+- `images/p5-books/`: Green Acres and Ecovention Europe, from the a.wjerk.shop case study `case-study-twobooks`. Full books: Dropbox `1 Work/Green Acres Book/2 Green Acres Final/GreenAcresBook.pdf`, `1 Work/EcoventionEurope/201709062305-00-EcoventionEurope.pdf` (248 and 314 pages, 8 × 8 in).
+- `images/p5-micagrad/`: the 2020 mailer and *Slash* (2022), from `case-study-micagradadmissions`.
+- `images/p5-books/pairs/`: six matched true reader spreads (even PDF page left, odd right; printed folio = PDF page − 2 in both books), Green Acres vs Ecovention Europe, 150 dpi from the full PDFs. PDF pages: forewords GA 8–9 / EE 8–9; section openers GA 50–51 / EE 38–39; essay text GA 40–41 / EE 136–137 (both almost all running text); image pages GA 188–189 / EE 228–229; chronologies GA 222–223 / EE 264–265; glossary GA 234–235 / EE 294–295. The first, wrongly paired odd–even set is in `pairs/202612020000-odd-even-old/`.
+- `images/p5-contemporary-site/`: 16 screen grabs of contemporary.ookb.co, 2026-12-02 (13 desktop at 1440 × 900, 3 phone at 390 × 844, @2x).
+
+## Part 7, added 2026-12-02: Juniper, 0 to 6
+
+`images/p7-juniper-stages/`: 11 images, one per slide, cropped from the Figma file "Juniper Ideas" (r1hlgwbSv8nasma6L6iNyJ), whose pages are the stages: 0 Random Form-storming and Collecting, 1 Some Actual Ideas, 2 Narrowing it down 020240603, 3 Narrowing it down 20240606, 4 A Solid Direction, 5 Nearing the End, 6 A Direction (where it landed). In the lecture file as section 1310:2, a clickable flow named "Juniper 0 to 6".
+
+## D Center, back in for slides, 2026-12-02
+
+`images/p5-dcenter-figma/`, rendered at 150 dpi from Dropbox `1 Work/z_Archives/`: the presentation `Sample Brand Guidelines PDF/D_CENTER_PRESENT-kbupdate2.pdf` (23 pp) and the guidelines `BrandGuidelines/201303111225-D_CENTER_ID.pdf` (24 pp). The yellow flag identity, with Tony Venne. In the lecture Figma as frame 1311:2.
+
+- `present-p13`: circle + flag + D =
+- `present-p15`, `present-p16`: flag variation grids, yellow and one color
+- `present-p18`: crossed flags, Design Conversations
+- `present-p21`: the flag hung on a building
+- `present-p22`: map-pin flags
+- `present-p23`: t-shirt mockup (the last page)
+- `id-p08`: the flag shape, averaged from US, sailing and state flags
+- `id-p11`: grid of flag shapes with the D
+
+## Drawing on Tempered Glass (Erin Barach), 2026-12-02
+
+`images/p8-tempered-glass/`, from Dropbox `1 Work/0202504031130-DrawingOnTemperedGlass/0202511072144-TemperedGlass-Interior Folder/0202511182247-TemperedGlass-Interior-ANDCOVER-spreads.pdf` (42 PDF pages; 1 and 42 are the covers, the rest are spreads). In the lecture Figma as frame 1311:33.
+
+- `tg-00-cover`: front cover
+- `tg-01-pdf10`: "I've been thinking about black holes lately" (painting left, one line and a drawn cross right)
+- `tg-02-pdf18`: "Morning thoughts" (painting left; poem and drawn line beside the cover painting right)
+- `tg-03-pdf20`: "Body Conscious" (two tall paintings flanking the poem, part set upside down)
+- `tg-04-pdf23`: "Something About Hope" (full-bleed drawing left, poem over the edge of a painting right)
+- `tg-05-pdf28`: "Messages from the fire" (line drawing left, title beside a dark painting right)
+- `tg-06-pdf29`: "Satellite Imagery" (gray painting with a black bar left, poem right)
+
+## More Urbanite (2026-12-02)
+
+Figma frame 1315:2, "Kean: more Urbanite", in the gap just right of the images frame, level with section 5: https://www.figma.com/design/ltomqlGJOWEk1NEu0T9LSr/AY26---AY27-Lectures-and-Presentations?node-id=1315-2
+
+From Dropbox `cape/ookb/work/urbanite/`, each labeled with its file name: Urb91-BeesCover.jpg, Urb98-Cover.jpg, Urb99-ArtSpread.jpg, Urb96-ExpDate.jpg, Urb80_TheSunTwitter.jpg.
+
+## HR Insights issues 2 and 3, original template (2026-12-02)
+
+Figma frame 1316:2, right of the contemporary.ookb.co grabs: https://www.figma.com/design/ltomqlGJOWEk1NEu0T9LSr/AY26---AY27-Lectures-and-Presentations?node-id=1316-2
+
+Reader spreads, even page left, 150 dpi, in `images/p6-hr-early/`. Printed page = PDF page.
+- Issue 2 (May/June 2012): pp. 10–11 Mentoring, 12–13 The Shrinking Pipeline, 18–19 Millennials and the World of Work
+- Issue 3 (July/Aug 2012): pp. 10–11 Engaged Employees / Christmas in August, 12–13 Boomerang Employees, 14–15 How to Hire the Right VP of Sales
+
+## Urbanite issue 100, Nov 2015 (2026-12-02)
+
+Figma frame 1316:24, right of the HR frame: https://www.figma.com/design/ltomqlGJOWEk1NEu0T9LSr/AY26---AY27-Lectures-and-Presentations?node-id=1316-24
+
+From the Kindle-folder PDF (single pages, printed page = PDF page), in `images/p5-urbanite-100/`: pp. 14–15 The Case for Reconciliation, 26–27 The Fire Last Time, 52–53 Who Can Save Sandtown?, 86–87 numbered fixes 7 and 8, 98–99 the band-aid disaster ratings, 110–111 poems and a painting. Left out 72–73 (half ad).
+
+## Chair-ness at Union Craft Brewing (2026-12-02)
+
+Figma frame 1318:2, in the gap right of section 8 (column x 66152, below "more Urbanite"): https://www.figma.com/design/ltomqlGJOWEk1NEu0T9LSr/AY26---AY27-Lectures-and-Presentations?node-id=1318-2
+
+The seven photos from a.wjerk.shop/case-study-chairness, `chairness-union-01…07.webp`, in `images/p8-chairness-union/` as JPGs. The web copies are 1024×768, and so are the "originals" in a.wjerk.shop-private `_source-art/case-study-chairness/`, so the web copies were used. Each is labeled with its file name and page caption. 01 is the hero and has no caption on the page.
+
+## Urbanite 99 (Sep 2012), Bjorn's design (2026-12-02)
+
+Figma frame 1321:2, right of the Urbanite 100 frame: https://www.figma.com/design/ltomqlGJOWEk1NEu0T9LSr/AY26---AY27-Lectures-and-Presentations?node-id=1321-2
+
+Source: Dropbox `1 Work/z_Archives/2012/Urb99 Sep 2012/`. In `images/p5-urbanite-99/`, 150 dpi.
+- Cover: `Sep2012_covers SemiFinal.pdf` p. 3, the boy photo marked "no. 99, september 2012". The 13 pages of `Sep2012_covers.pdf` are earlier concepts (Urbanite Project 2012 / Healthy Food Challenge / Setting the Scene) and none of them is this cover.
+- Feature "The Missing" (Anne Haddad): `UrbFeatureSpreads.pdf`, 4 PDF pages, each already a spread. This is a draft dated Aug 13, 2012: footers still read "Urbanite #89 November 2011", with "Ads" boxes and a lorem-ipsum pull quote, so pp. 2–3, 4–5, 6–7, 8–9 are draft folios, not the printed issue's pages.
+
+## Sundays Energy archive (2026-12-02)
+
+Unzipped Dropbox `1 Work/z_Archives/2012/sundaysenergy.zip` to `sundaysenergy-unzipped/` beside it (zip untouched; `__MACOSX` skipped): 2,902 files, 775 MB. It's the 2011–12 project-tracker export (uploads filed by date, chat transcripts, Drupal site backups), mostly bug and dev screenshots. No Sundays Energy logo, no print, and nothing from the biodiesel years.
+
+Figma frame 1331:2 "Kean: Sundays Energy (2026-12-02)", right of Urbanite 99: https://www.figma.com/design/ltomqlGJOWEk1NEu0T9LSr/AY26---AY27-Lectures-and-Presentations?node-id=1331-2
+
+Eight picks in `images/p3-sundays-energy/`, all 2011 by upload date: Labori.us logo ideas, Labori.us landing mockup, Labs outline diagram (Sundays Energy / Kai Curry / Office of Kristian Bjornard), ACF member profile, ACF opportunity listings, Minneapolis email page, PaloVia product page (staging), Gorton Studios site. All 8 added to deck v2, Biodiesel row 1324:74, as slides 1332:2–1332:23 (clones of 1278:2), between "Customers asked" (1325:92) and Biodiesel People. Sources are only ~770–1370 px wide, so they will look soft full-screen.

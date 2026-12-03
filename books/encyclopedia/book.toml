@@ -1,0 +1,31 @@
+# Lectures and Workshops: an encyclopedia of the talks and workshops in this
+# repo, collected in place. chapters/order.txt points at each lecture's or
+# workshop's main file; nothing is copied in. `bjook build` reads this.
+
+kind   = "essays"
+title  = "Lectures and Workshops"
+author = "Kristian Bjornard"
+
+[page]                  # US Letter, no bleed
+width   = "8.5in"
+height  = "11in"
+top     = "0.75in"
+bottom  = "1in"
+inside  = "1in"
+outside = "1.75in"      # a long page needs a shorter line; the outer
+                        # margin keeps the Manutius measure readable
+
+[type]
+text      = "Gentium"
+text_alt  = "Libre Franklin"
+mono      = "Space Mono"
+size      = "11.5pt"
+fonts_dir = "~/Code/libreFontLibrary/Families"
+
+[essays]
+accent = "#c53965"
+ink    = "#191513"
+source = "~/Code/lectureScripts"   # the repo's last commit dates the edition
+
+[folio]
+position = "bottom-center"
